@@ -30,9 +30,6 @@
 
 ***
 
-<img alt="AgVC" src="https://github.com/user-attachments/assets/cb5252ed-931e-4ecf-8084-af60eca6079e" />   
-   
+<img alt="AgVC" src="https://github.com/user-attachments/assets/05001de8-707f-4349-91c8-bbbc51de9e50" />
 
-
-<img alt="AgVC1" src="https://github.com/user-attachments/assets/b18fdbd2-cc29-4cd3-937e-b9d70fa53e21" />
 
